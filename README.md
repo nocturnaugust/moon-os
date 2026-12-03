@@ -17,9 +17,10 @@ Moon OS is a three-layer system. Everything runs sandboxed at user level, in rin
 
 ## In the works
 
-- Moving the desktop itself into userland (moondesk)
+- A clock that heals itself: if the laptop dies and forgets the date, Moon OS takes the time from the network when it boots — and leaves a good clock alone
+- The next beta update: the Packages app finished properly, and Wi-Fi that hunts for your saved network from the moment it boots
 - An SSH client, built from scratch like the rest
 
 ## Status
 
-Personal project, in beta, under active development. No downloads yet — it's being built and tested on one laptop first.
+Personal project, in beta, under active development. Moon OS has a home on the web now: os.nocturn.lat tells the story, and at moon.nocturn.lat the Beta runs live in your browser — your own session, straight off my home server. No public release yet; it's still being built and tested on one laptop first.
